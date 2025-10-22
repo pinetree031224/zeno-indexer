@@ -1,0 +1,24 @@
+type ZenoHub_FaucetClaimed {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
+type ZenoHub_TokenStaked {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
+type ZenoHub_TokenUnstaked {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
